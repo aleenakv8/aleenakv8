@@ -2,7 +2,7 @@
 
 ### Data Analyst | MIS Reporting | Power BI | Python | SQL
 
-📍 Chennai, India
+📍 India
 
 I am a Data Analyst with a background in Artificial Intelligence and software development. I enjoy transforming raw data into meaningful insights through data analysis, reporting, visualization, and machine learning.
 
